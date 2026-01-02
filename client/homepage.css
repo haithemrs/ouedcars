@@ -1,0 +1,274 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #162836;
+    color: #fff;
+    padding: 10px 0;
+    height: 130px; /* Added 'px' unit */
+    width: 100%; /* Adjusted width to be 100% */
+}
+
+.logo {
+    position: relative; /* Added position */
+    top: 50px;
+    margin-left: 50px;
+    margin-top: -60px;
+    width: 120px; /* Added 'px' unit */
+    height: 120px; /* Added 'px' unit */
+}
+
+#container {
+    
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal;  
+    width: 80%;
+    margin-top:-70px;
+    margin-left: 200px;
+    padding: 20px 0;
+    
+}
+
+.container {
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    position: relative;
+    width: 100%;
+    height: 850px;
+    overflow: hidden;
+    text-align: center; /* Center align the content horizontally */
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px 0;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+.car {
+    width: 1280px;
+    height: 850px;
+    opacity: 0; /* Initially set opacity to 0 */
+    position: absolute; /* Position cars relative to the container */
+    top: 60px; /* Align cars to the top of the container */
+    left: 50%; /* Move cars to the center horizontally */
+    transform: translateX(-50%); /* Adjust horizontal position to center */
+}
+
+/* Animation for sliding in each car */
+@keyframes slideIn {
+    0% { opacity: 0; left: -100%; } /* Start position */
+    5%, 95% { opacity: 1; left: 50%; } /* Slide in */
+    100% { opacity: 0; left: -100%; } /* Slide out */
+}
+
+/* Apply the animation to each car with a staggered delay */
+.car:nth-child(1) { animation: slideIn 5s linear 0s forwards infinite; }
+.car:nth-child(2) { animation: slideIn 5s linear 5s forwards infinite; } /* Decrease delay */
+.car:nth-child(3) { animation: slideIn 5s linear 10s forwards infinite; } /* Decrease delay */
+.car:nth-child(4) { animation: slideIn 5s linear 15s forwards infinite; } /* Decrease delay */
+.car:nth-child(5) { animation: slideIn 5s linear 20s forwards infinite; } /* Decrease delay */
+.car:nth-child(6) { animation: slideIn 5s linear 25s forwards infinite; } /* Decrease delay */
+
+
+
+
+.listingtitle {
+
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    text-align: center; /* Center align the content horizontally */
+    border-radius: 300px;
+}
+
+#carListings {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.carBox {
+    background-color: #bfa295;
+    width: calc(25% - 20px); /* Adjust width as needed */
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+}
+
+.carBox img {
+    width: 100%;
+    height: auto;
+}
+
+.carBox h3, .carBox p {
+    margin: 5px 0;
+}
+
+
+
+
+
+#faq {
+    margin-top: 20px;
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    text-align: center;
+    
+}
+
+.question {
+    background-color: #bfa295;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+     font-weight: <weight>;
+     font-style: normal;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 5px solid #ccc;
+    border-radius: 1000px;
+    padding: 15px;
+}
+
+.question h3 {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.question p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*background-color: #162836;
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    bfa295*/
+
+
+
+    footer {
+        
+        background-color: #162836;
+        color: #fff;
+        font-family: "Bruno Ace", sans-serif;
+        font-weight: 400;
+        padding: 20px 0;
+        text-align: center;
+    }
+    
+    #contact-info, .follow-us {
+        margin-bottom: 20px;
+    }
+    
+    .contact-info h3, .follow-us h3 {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        /* Change font color here */
+    }
+    
+    .contact-info p {
+        font-size: 16px;
+        line-height: 1.5;
+         /* Change font color here */
+    }
+    
+    .follow-us ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    
+    .follow-us ul li {
+        display: inline-block;
+        margin-right: 10px;
+    }
+    
+    .follow-us ul li:last-child {
+        margin-right: 0;
+    }
+    
+    .follow-us ul li a {
+        display: inline-block;
+        width: 50px; /* Adjust width of circle */
+        height: 50px; /* Adjust height of circle */
+        border-radius: 50%; /* Create circle shape */
+        overflow: hidden; /* Hide overflow content (image) */
+        background-size: cover; /* Cover the entire circle */
+        text-indent: -9999px; /* Move text off-screen */
+        color: transparent; /* Make text transparent */
+    }
+    
+    .follow-us ul li:nth-child(1) a {
+        background-image: url('facebook2.png'); /* Link image */
+    }
+    
+    .follow-us ul li:nth-child(2) a {
+        background-image: url('twitter2.png'); /* Link image */
+    }
+    
+    .follow-us ul li:nth-child(3) a {
+        background-image: url('instagram.jpg'); /* Link image */
+    }
+    
+    .follow-us ul li a img {
+        display: none; /* Hide the image element */
+    }
+    
+    .follow-us ul li a:hover {
+        background-color: #bfa295; /* Change to your preferred hover color */
+    }
+    

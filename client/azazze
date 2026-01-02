@@ -1,0 +1,33 @@
+.car {
+    width: 1080px;
+    height: 690px;
+   
+        position: absolute;
+        top: 40%;
+        left: -100px; /* Start position off the screen */
+        animation: drive 10s cubic-bezier(0.4, 0, 0.2, 1) infinite; /* Animation */
+    
+    
+
+
+       
+        /* Adjust the delay for each car */
+        .car:nth-child(2) {
+            animation-delay: 2s; /* Delay the animation of the second car by 2 seconds */
+        }
+        .car:nth-child(3) {
+            animation-delay: 4s; /* Delay the animation of the third car by 4 seconds */
+        }
+        .car:nth-child(4) {
+            animation-delay: 6s; /* Delay the animation of the fourth car by 6 seconds */
+        }
+        .car:nth-child(5) {
+            animation
+            -delay: 8s; /* Delay the animation of the fifth car by 8 seconds */
+        }
+        @keyframes drive {
+            0% { left: -100px; } /* Start position */
+            100% { left: calc(100% + 100px); } /* End position */
+        }
+
+}

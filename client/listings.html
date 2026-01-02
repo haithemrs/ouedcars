@@ -1,0 +1,302 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&display=swap" rel="stylesheet">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&family=Mukta:wght@200;300;400;500;600;700;800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <title>OuedCars</title>
+    <link rel="stylesheet" href="Listings.css">
+</head>
+<body>
+    <header>
+        <img class="logo" src="logo-color.png" alt="logo" width="95px">
+        <div id="container">
+            <h1>OuedCars</h1>
+            <nav>
+                <ul>
+                    <li class="scripts"><a href="homepage.html">Homepage</a></li>
+                    <li><a href="sell.html">Sell Your Car</a></li>
+                    <li><a href="homepage.html#faq">FAQs</a></li>
+                    <li><a href="homepage.html#contact-info">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="filter">
+        <div class="container">
+            <h2>Filter Cars</h2>
+            <form>
+                <div class="search-fields">
+                    <div class="search-field">
+                        <label for="brand">Brand:</label>
+                        <input type="text" id="brand" name="brand">
+                    </div>
+                    <div class="search-field">
+                        <label for="model">Model:</label>
+                        <input type="text" id="model" name="model">
+                    </div>
+                    <div class="search-field">
+                        <label for="year">Year:</label>
+                        <input type="number" id="year" name="year">
+                    </div>
+                    <div class="search-field">
+                        <label for="price">Price:</label>
+                        <input type="number" id="price" name="price">
+                    </div>
+                </div>
+    
+                <!-- Add more filters as needed -->
+    
+                <button type="submit">Apply Filters</button>
+            </form>
+        </div>
+    </section>
+    
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const form = document.querySelector('form');
+            const carListings = document.querySelectorAll('.carBox');
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+
+                const brand = document.getElementById('brand').value.toLowerCase();
+                const model = document.getElementById('model').value.toLowerCase();
+                const year = document.getElementById('year').value.toLowerCase();
+                const price = document.getElementById('price').value.toLowerCase();
+
+                carListings.forEach(function (car) {
+                    const carBrand = car.dataset.brand.toLowerCase();
+                    const carModel = car.dataset.model.toLowerCase();
+                    const carYear = car.dataset.year.toLowerCase();
+                    const carPrice = car.dataset.price.toLowerCase();
+
+                    const showCar =
+                        carBrand.includes(brand) &&
+                        carModel.includes(model) &&
+                        carYear.includes(year) &&
+                        carPrice.includes(price);
+
+                    car.style.display = showCar ? 'block' : 'none';
+                });
+            });
+        });
+    </script>
+
+    
+    <section id="carListings">
+        <h2 class="listingtitle">Car Listings</h2>
+
+        <div class="carBox" data-brand="audi" data-model="a3" data-year="2022" data-price="20000">
+            <a href="car-details.html">
+            <img src="car1.jpg" alt="Car 1">
+            </a>
+            <h3>Brand: Audi</h3>
+            <h2>Model: A3</h2>
+            <p>Price: $20000</p>
+            <P>Year: 2022</P>
+        </div>
+        <!-- Repeat this block for each car -->
+        <!-- Example: -->
+        <div class="carBox" data-brand="audi" data-model="a4" data-year="2022" data-price="25000">
+            <a href="a4.html">
+            <img src="car2.jpg" alt="Car 2">
+            </a>
+            <h3>Brand: Audi</h3>
+            <h2>Model: A4</h2>
+            <p>Price: $25000</p>
+            <P>Year: 2022</P>
+        </div>
+
+        
+
+         <div class="carBox" data-brand="bmw" data-model="m5" data-year="2020" data-price="30000">
+            <a href="m5.html">
+            <img src="car3.jpg" alt="Car 3">
+            </a>
+            <h3>Brand: BMW </h3>
+            <h2>Model: M5</h2>
+            <p>Price: $30000</p>
+            <P>Year: 2020</P>
+        </div>
+        <!-- Repeat this block for each car -->
+        <!-- Example: -->
+        
+        <div class="carBox" data-brand="renault" data-model="3008" data-year="2023" data-price="20000">
+            <a href="3008.html">
+            <img src="car4.jpg" alt="Car 4">
+            </a>
+               <h3>Brand: Renault</h3>
+               <h2>Model: 3008 </h2>
+               <p>Price: $20000</p>
+               <P>Year: 2023</P>
+           </div>
+
+
+         <div class="carBox" data-brand="mercedes" data-model="amg s500" data-year="2018" data-price="30000">
+            <a href="amg.html">
+            <img src="car5.jpg" alt="Car 4">
+            </a>
+            <h3>Brand: Mercedes</h3>
+            <h2>Model: AMG S500</h2>
+            <p>Price: $30000</p>
+            <P>Year: 2018</P>
+        </div>
+
+        <div class="carBox" data-brand="citroen" data-model="305" data-year="2019" data-price="10000">
+            <a href="305.html">
+            <img src="car6.jpg" alt="Car 5">
+            </a>
+               <h3>Brand: Citroen</h3>
+               <h2>Model: 305</h2>
+               <p>Price: $10000</p>
+               <P>Year: 2019</P>
+           </div>
+
+           <div class="carBox" data-brand="renault" data-model="302" data-year="2016" data-price="5000">
+            <a href="302.html">
+            <img src="car7.jpg" alt="Car 6">
+            </a>
+               <h3>Brand: Renault</h3>
+               <h2>Model: 302</h2>
+               <p>Price: $5000</p>
+               <P>Year: 2016</P>
+           </div>
+
+           <div class="carBox" data-brand="renault" data-model="r200" data-year="2008" data-price="3000">
+            <a href="r200.html">
+            <img src="car8.jpg" alt="Car 7">
+            </a>
+               <h3>Brand: Renault </h3>
+               <h2>Model: R200</h2>
+               <p>Price: $3000</p>
+               <P>Year: 2008</P>
+           </div>
+
+           <div class="carBox" data-brand="audi" data-model="q3" data-year="2019" data-price="25000">
+            <a href="q3.html">
+            <img src="car9.jpg" alt="Car 8">
+            </a>
+               <h3>Brand: Audi</h3>
+               <h2>Model: Q3 </h2>
+               <p>Price: $25000</p>
+               <P>Year: 2019</P>
+           </div>
+
+           <div class="carBox" data-brand="hyundai" data-model="Corolla" data-year="2014" data-price="7000">
+            <a href="corolla.html">
+            <img src="car10.jpg" alt="Car 8">
+            </a>
+               <h3>Brand: Hyundai</h3>
+               <h2>Model: Corolla </h2>
+               <p>Price: $7000</p>
+               <P>Year: 2014</P>
+           </div>
+
+           <div class="carBox" data-brand="kia" data-model="picanto" data-year="2015" data-price="3000">
+            <a href="picanto.html">
+            <img src="car11.jpg" alt="Car 8">
+            </a>
+               <h3>Brand: Kia</h3>
+               <h2>Model: Picanto </h2>
+               <p>Price: $3000</p>
+               <P>Year: 2015</P>
+           </div>
+
+           <div class="carBox" data-brand="tesla" data-model="model y" data-year="2021" data-price="70000">
+            <a href="y.html">
+            <img src="car12.jpeg" alt="Car 8">
+        </a>
+        
+               <h3>Brand: Tesla</h3>
+               <h2>Model: Model Y </h2>
+               <p>Price: $70000</p>
+               <P>Year: 2021</P>
+           </div>
+
+           <div class="carBox" data-brand="lamborghini" data-model="urus" data-year="2018" data-price="90000">
+            <a href="urus.html">
+            <img src="car13.jpg" alt="Car 8">
+            </a>
+               <h3>Brand: Lamborghini</h3>
+               <h2>Model: Urus </h2>
+               <p>Price: $90000</p>
+               <P>Year: 2018</P>
+           </div>
+
+           <div class="carBox" data-brand="toyota" data-model="Mitsuki" data-year="2007" data-price="2500">
+            <img src="car14.jpg" alt="Car 8">
+               <h3>Brand: Mitsuki</h3>
+               <h2>Model: Toyota </h2>
+               <p>Price: $2500</p>
+               <P>Year: 2007</P>
+           </div>
+
+           <div class="carBox" data-brand="opel" data-model="model z" data-year="2021" data-price="40000">
+            <img src="car15.jpeg" alt="Car 8">
+               <h3>Brand: Opel</h3>
+               <h2>Model: Model Z </h2>
+               <p>Price: $40000</p>
+               <P>Year: 2021</P>
+           </div>
+
+           <div class="carBox" data-brand="toyota" data-model="tahoma" data-year="2006" data-price="4000">
+            <img src="car16.jpeg" alt="Car 8">
+               <h3>Brand: Toyota</h3>
+               <h2>Model: Tahoma </h2>
+               <p>Price: $4000</p>
+               <P>Year: 2006</P>
+           </div>
+
+           <div class="carBox" data-brand="range" data-model="BullStage" data-year="2017" data-price="15000">
+            <img src="car17.jpg" alt="Car 8">
+               <h3>Brand: Range Rover</h3>
+               <h2>Model: BullStage </h2>
+               <p>Price: $15000</p>
+               <P>Year: 2017</P>
+           </div>
+
+           <div class="carBox" data-brand="chevrolet" data-model="truck c" data-year="2010" data-price="15000">
+            <img src="car18.jpg" alt="Car 8">
+               <h3>Brand: Chevrolet</h3>
+               <h2>Model: Truck C </h2>
+               <p>Price: $15000</p>
+               <P>Year: 2010</P>
+           </div>
+
+          
+
+        </section>
+    
+
+
+
+
+
+        <footer>
+            <div id="contact-info">
+                <h3>Contact Us</h3>
+                <p>Email: contact@ouedcars.com</p>
+                <p>Phone: 0599887766</p>
+                <p>Address: El Khroub, Constantine, Algeria</p>
+            </div>
+            <div class="follow-us">
+                <h3 >Follow Us</h3>
+                <ul>
+                    <li><a href="https://web.facebook.com/">Facebook</a></li>
+                    <li><a href="https://twitter.com/home">Twitter</a></li>
+                    <li><a href="https://www.instagram.com/">Instagram</a></li>
+                </ul>
+            </div>
+        </footer>
+</body>
+</html>

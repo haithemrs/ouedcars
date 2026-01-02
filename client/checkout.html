@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&display=swap" rel="stylesheet">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&family=Mukta:wght@200;300;400;500;600;700;800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <title>Checkout</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <header>
+        <img class="logo" src="logo-color.png" alt="logo" width="95px">
+        <div id="container">
+            <h1>OuedCars</h1>
+            <nav>
+                <ul>
+                    <li class="scripts"><a href="homepage.html">Homepage</a></li>
+                    <li><a href="sell.html">Sell Your Car</a></li>
+                    <li><a href="homepage.html#faq">FAQs</a></li>
+                    <li><a href="homepage.html#contact-info">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="checkout-form">
+        <div class="container">
+            <h2>Fill out your information</h2>
+            <form action="submit_checkout.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="message">Message (optional):</label>
+                <textarea id="message" name="message"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div id="contact-info">
+            <h3>Contact Us</h3>
+            <p>Email: contact@ouedcars.com</p>
+            <p>Phone: 0599887766</p>
+            <p>Address: El Khroub, Constantine, Algeria</p>
+        </div>
+        <div class="follow-us">
+            <h3 >Follow Us</h3>
+            <ul>
+                <li><a href="https://web.facebook.com/">Facebook</a></li>
+                <li><a href="https://twitter.com/home">Twitter</a></li>
+                <li><a href="https://www.instagram.com/">Instagram</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

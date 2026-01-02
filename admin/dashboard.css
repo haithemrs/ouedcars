@@ -1,0 +1,37 @@
+/* Include styles for header, container, and footer from previous examples */
+
+/* Dashboard styles */
+section#analytics,
+section#recent-activity,
+section#quick-access {
+    padding: 40px 0;
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-gap: 20px;
+}
+
+.metric {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.metric h3 {
+    margin-top: 0;
+}
+
+.metric p {
+    margin: 10px 0;
+}
+
+#recent-activity ul {
+    list-style: none;
+    padding: 0;
+}
+
+#recent-activity ul li {
+    margin-bottom: 10px;
+}

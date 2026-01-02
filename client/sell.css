@@ -1,0 +1,210 @@
+/* Include styles for header, container, nav, and footer from previous examples */
+
+
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #162836;
+    color: #fff;
+    padding: 10px 0;
+    height: 130px; /* Added 'px' unit */
+    width: 100%; /* Adjusted width to be 100% */
+}
+
+.logo {
+    position: relative; /* Added position */
+    top: 50px;
+    margin-left: 50px;
+    margin-top: -60px;
+    width: 120px; /* Added 'px' unit */
+    height: 120px; /* Added 'px' unit */
+}
+
+#container {
+    
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal;  
+    width: 80%;
+    margin-top:-70px;
+    margin-left: 200px;
+    padding: 20px 0;
+    
+}
+.container {
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    position: relative;
+    width: 100%;
+    height: 850px;
+    overflow: hidden;
+    text-align: center; /* Center align the content horizontally */
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px 0;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+/* Sell form styles */
+section#sell-form {
+    padding: 40px 0;
+}
+
+#sell-form form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+#sell-form label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+#sell-form input[type="text"],
+#sell-form input[type="number"],
+#sell-form textarea,
+#sell-form select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#sell-form button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#sell-form button:hover {
+    background-color: #555;
+}
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    margin-top: -250px; /* Adjust as needed */
+    background-color: #162836;
+    color: #fff;
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    padding: 20px 0;
+    text-align: center;
+}
+
+
+.contact-info, .follow-us {
+    margin-bottom: 20px;
+}
+
+.contact-info h3, .follow-us h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    /* Change font color here */
+}
+
+.contact-info p {
+    font-size: 16px;
+    line-height: 1.5;
+     /* Change font color here */
+}
+
+.follow-us ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.follow-us ul li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.follow-us ul li:last-child {
+    margin-right: 0;
+}
+
+.follow-us ul li a {
+    display: inline-block;
+    width: 50px; /* Adjust width of circle */
+    height: 50px; /* Adjust height of circle */
+    border-radius: 50%; /* Create circle shape */
+    overflow: hidden; /* Hide overflow content (image) */
+    background-size: cover; /* Cover the entire circle */
+    text-indent: -9999px; /* Move text off-screen */
+    color: transparent; /* Make text transparent */
+}
+
+.follow-us ul li:nth-child(1) a {
+    background-image: url('facebook2.png'); /* Link image */
+}
+
+.follow-us ul li:nth-child(2) a {
+    background-image: url('twitter2.png'); /* Link image */
+}
+
+.follow-us ul li:nth-child(3) a {
+    background-image: url('instagram.jpg'); /* Link image */
+}
+
+.follow-us ul li a img {
+    display: none; /* Hide the image element */
+}
+
+.follow-us ul li a:hover {
+    background-color: #bfa295; /* Change to your preferred hover color */
+}

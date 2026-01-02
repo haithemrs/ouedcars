@@ -1,0 +1,344 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #162836;
+    color: #fff;
+    padding: 10px 0;
+    height: 130px; /* Added 'px' unit */
+    width: 100%; /* Adjusted width to be 100% */
+}
+
+.logo {
+    position: relative; /* Added position */
+    top: 50px;
+    margin-left: 50px;
+    margin-top: -60px;
+    width: 120px; /* Added 'px' unit */
+    height: 120px; /* Added 'px' unit */
+}
+
+#container {
+    
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal;  
+    width: 80%;
+    margin-top:-70px;
+    margin-left: 200px;
+    padding: 20px 0;
+    
+}
+
+.container {
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    position: relative;
+    width: 100%;
+    height: 850px;
+    overflow: hidden;
+    text-align: center; /* Center align the content horizontally */
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px 0;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+.car-images {
+    margin-top: -10px;
+    margin-left: -500PX;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Hide overflowing images */
+}
+
+.car-images img {
+    height: 633px;
+    width: 964px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    animation: slideImage 5s linear ; /* Apply animation */
+}
+
+@keyframes slideImage {
+    0% {
+        transform: translateX(-100%); /* Start image from the left */
+    }
+    50% {
+        transform: translateX(0); /* Stop image in the center */
+    }
+    100% {
+        transform: translateX(0%); /* End image to the right */
+    }
+}
+
+
+
+
+
+.buy-now {
+    position: absolute;
+    margin-top:70px;
+    margin-left:1500px;
+    width: 300px;
+    height: 300px;
+}
+
+.buy-now-button {
+    background-color: #bfa295;
+    color: #fff;
+    border: none;
+    padding: 30px 45px; /* Adjust padding to make the button bigger */
+    font-size: 20px; /* Adjust font size to make the text bigger */
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+.buy-now-button:hover {
+    background-color: #162836;
+}
+
+.additional-button {
+    margin-left: - 400px;
+    margin-top: 30px;
+    background-color: #bfa295;
+    color: #fff;
+    border: none;
+    padding: 30px 45px; /* Adjust padding to make the button bigger */
+    font-size: 20px; /* Adjust font size to make the text bigger */
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.additional-button:hover {
+    background-color: #162836;*
+}
+
+
+
+#car-info {
+    
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+ 
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 30px; /* Adjust as needed */
+}
+
+#car-info h2 {
+    margin-top: 0;
+    text-align: left; /* Align text to the left */
+}
+
+.specifications,
+.seller-info {
+    margin-top: 20px;
+    text-align: left; /* Align text to the left */
+}
+
+.specifications h3,
+.seller-info h3 {
+    margin-top: 0;
+}
+
+.specifications ul,
+.seller-info ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+.specifications ul li,
+.seller-info ul li {
+    margin-bottom: 5px;
+}
+
+.car-images-container {
+    width: calc(75% - 20px); /* Adjust width as needed */
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex; /* Use flexbox for layout */
+    flex-direction: row; /* Display images horizontally */
+    justify-content: flex-start; /* Align images to the start */
+    align-items: center; /* Center align items vertically */
+    margin-left: auto; /* Move container to the right */
+    margin-top: -350px;
+}
+
+.car-image-box {
+    flex: 0 0 auto; /* Prevent images from growing */
+    width: calc(25% - 20px); /* Adjust width as needed */
+    margin: 0 10px; /* Add space between images */
+}
+
+.car-image-box img {
+    max-width: 100%; /* Ensure image fits within container */
+    height: auto; /* Maintain aspect ratio */
+}
+
+.car-image-box h3,
+.car-image-box p {
+    margin: 5px 0;
+}
+
+
+.car-images-container1 {
+    width: calc(75% - 20px); /* Adjust width as needed */
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex; /* Use flexbox for layout */
+    flex-direction: row; /* Display images horizontally */
+    justify-content: flex-start; /* Align images to the start */
+    align-items: center; /* Center align items vertically */
+    margin-left: auto; /* Move container to the right */
+    margin-top: 0px;
+}
+
+.car-image-box1 {
+    flex: 0 0 auto; /* Prevent images from growing */
+    width: calc(25% - 20px); /* Adjust width as needed */
+    margin: 0 10px; /* Add space between images */
+}
+
+.car-image-box1 img {
+    max-width: 100%; /* Ensure image fits within container */
+    height: auto; /* Maintain aspect ratio */
+}
+
+.car-image-box1 h3,
+.car-image-box1 p {
+    margin: 5px 0;
+}
+
+
+
+
+footer {
+    margin-top:00px;
+    background-color: #162836;
+    color: #fff;
+    font-family: "Bruno Ace", sans-serif;
+    font-weight: 400;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.contact-info, .follow-us {
+    margin-bottom: 20px;
+}
+
+.contact-info h3, .follow-us h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    /* Change font color here */
+}
+
+.contact-info p {
+    font-size: 16px;
+    line-height: 1.5;
+     /* Change font color here */
+}
+
+.follow-us ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.follow-us ul li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.follow-us ul li:last-child {
+    margin-right: 0;
+}
+
+.follow-us ul li a {
+    display: inline-block;
+    width: 50px; /* Adjust width of circle */
+    height: 50px; /* Adjust height of circle */
+    border-radius: 50%; /* Create circle shape */
+    overflow: hidden; /* Hide overflow content (image) */
+    background-size: cover; /* Cover the entire circle */
+    text-indent: -9999px; /* Move text off-screen */
+    color: transparent; /* Make text transparent */
+}
+
+.follow-us ul li:nth-child(1) a {
+    background-image: url('facebook2.png'); /* Link image */
+}
+
+.follow-us ul li:nth-child(2) a {
+    background-image: url('twitter2.png'); /* Link image */
+}
+
+.follow-us ul li:nth-child(3) a {
+    background-image: url('instagram.jpg'); /* Link image */
+}
+
+.follow-us ul li a img {
+    display: none; /* Hide the image element */
+}
+
+.follow-us ul li a:hover {
+    background-color: #bfa295; /* Change to your preferred hover color */
+}
